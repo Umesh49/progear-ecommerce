@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProGear - Premium Sports Equipment</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="index.html" class="logo">ProGear</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+            <div class="navbar-actions">
+                <a href="cart.html" class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Elevate Your Performance</h1>
+                    <p class="hero-subtitle">Discover premium sports equipment engineered for champions. Trusted by athletes worldwide.</p>
+                    <div class="hero-features">
+                        <span class="feature-tag">O World-Class Quality</span>
+                        <span class="feature-tag">O Fast Shipping</span>
+                        <span class="feature-tag">O Expert Support</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-primary btn-large">Explore Collection</a>
+                        <a href="about.html" class="btn btn-secondary btn-large">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="../public/professional-athlete-with-sports-equipment.jpg" alt="Professional athlete with sports equipment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">📦</div>
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Products Available</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🕐</div>
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Customer Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop by Category</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="../public/elite-running-shoes.jpeg" alt="Running shoes and gear">
+                        <span class="category-badge">Running</span>
+                    </div>
+                    <div class="category-content">
+                        <h3>Running</h3>
+                        <p>High-performance running gear and footwear</p>
+                        <a href="products.html?category=running" class="btn btn-secondary btn-small">Explore</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="../public/pro-basketball-shoes.webp" alt="Basketball equipment">
+                        <span class="category-badge">Basketball</span>
+                    </div>
+                    <div class="category-content">
+                        <h3>Basketball</h3>
+                        <p>Professional court essentials and accessories</p>
+                        <a href="products.html?category=basketball" class="btn btn-secondary btn-small">Explore</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="../public/premium-yoga-mats.jpeg" alt="Fitness equipment">
+                        <span class="category-badge">Fitness</span>
+                    </div>
+                    <div class="category-content">
+                        <h3>Fitness</h3>
+                        <p>Complete training solutions for every level</p>
+                        <a href="products.html?category=fitness" class="btn btn-secondary btn-small">Explore</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="../public/hiking-bagpacks.webp" alt="Outdoor adventure gear">
+                        <span class="category-badge">Outdoor</span>
+                    </div>
+                    <div class="category-content">
+                        <h3>Outdoor</h3>
+                        <p>Adventure and exploration gear for explorers</p>
+                        <a href="products.html?category=outdoor" class="btn btn-secondary btn-small">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <a href="products.html" class="view-all-link">View All →</a>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../public/elite-running-shoes.jpeg" alt="Elite Running Shoes">
+                        <span class="product-badge">Best Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Elite Running Shoes</h3>
+                        <p class="product-category">Running</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">€129.99</span>
+                            <a href="product-detail.html?id=1" class="btn btn-small">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../public/pro-basketball-shoes.webp" alt="Pro Basketball Shoes">
+                        <span class="product-badge sale">On Sale</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pro Basketball Shoes</h3>
+                        <p class="product-category">Basketball</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(95)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">€89.99</span>
+                            <a href="product-detail.html?id=2" class="btn btn-small">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../public/premium-yoga-mats.jpeg" alt="Premium Yoga Mat">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Yoga Mat</h3>
+                        <p class="product-category">Fitness</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">€49.99</span>
+                            <a href="product-detail.html?id=3" class="btn btn-small">View</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../public/hiking-bagpacks.webp" alt="Hiking Backpack">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hiking Backpack</h3>
+                        <p class="product-category">Outdoor</p>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(203)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="price">€159.99</span>
+                            <a href="product-detail.html?id=4" class="btn btn-small">View</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose ProGear</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Shipping</h3>
+                    <p>Free shipping on orders over €100. Delivered in 2-3 business days</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Quality Guarantee</h3>
+                    <p>100% authentic products with full warranty and money-back guarantee</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💬</div>
+                    <h3>Expert Support</h3>
+                    <p>24/7 customer service with knowledgeable sports professionals</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions with multiple payment options available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our Community</h2>
+                <p>Get exclusive deals, new product launches, and athletic tips delivered to your inbox</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About ProGear</h4>
+                    <p>Your trusted source for premium sports equipment and athletic gear since 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ProGear. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

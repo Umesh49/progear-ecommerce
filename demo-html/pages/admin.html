@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ProGear</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="admin-page">
+    <nav class="admin-navbar">
+        <div class="admin-navbar-container">
+            <div class="admin-brand">
+                <a href="admin.html" class="logo">ProGear Admin</a>
+            </div>
+            <div class="admin-user">
+                <span>👤 Admin User</span>
+                <a href="index.html" class="btn btn-small">Logout</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="admin-layout">
+        
+        <aside class="admin-sidebar">
+            <ul class="admin-menu">
+                <li><a href="#dashboard" class="admin-link active">Dashboard</a></li>
+                <li><a href="#products" class="admin-link">Products</a></li>
+                <li><a href="#orders" class="admin-link">Orders</a></li>
+                <li><a href="#customers" class="admin-link">Customers</a></li>
+                <li><a href="#analytics" class="admin-link">Analytics</a></li>
+                <li><a href="#settings" class="admin-link">Settings</a></li>
+            </ul>
+        </aside>
+
+        <main class="admin-content">
+            
+            <section id="dashboard" class="admin-section active">
+                <h1>Dashboard</h1>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>💰 Total Sales</h3>
+                        <p class="stat-value">€45,230</p>
+                        <p class="stat-change">+12% from last month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>📦 Total Orders</h3>
+                        <p class="stat-value">1,234</p>
+                        <p class="stat-change">+8% from last month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>👥 Total Customers</h3>
+                        <p class="stat-value">856</p>
+                        <p class="stat-change">+15% from last month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>📊 Avg Order Value</h3>
+                        <p class="stat-value">€36.70</p>
+                        <p class="stat-change">+3% from last month</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="products" class="admin-section">
+                <div class="section-header">
+                    <h1>Product Management</h1>
+                    <button class="btn btn-primary" onclick="openAddProductForm()">Add New Product</button>
+                </div>
+
+                
+                <form id="addProductForm" class="admin-form hidden">
+                    <h2>Add New Product</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="productName">Product Name</label>
+                            <input type="text" id="productName" placeholder="Enter product name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="productCategory">Category</label>
+                            <select id="productCategory" required>
+                                <option value="">Select Category</option>
+                                <option value="running">Running</option>
+                                <option value="basketball">Basketball</option>
+                                <option value="fitness">Fitness</option>
+                                <option value="outdoor">Outdoor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="productPrice">Price (€)</label>
+                            <input type="number" id="productPrice" placeholder="0.00" step="0.01" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="productStock">Stock Quantity</label>
+                            <input type="number" id="productStock" placeholder="0" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="productDescription">Description</label>
+                        <textarea id="productDescription" placeholder="Enter product description" required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Add Product</button>
+                        <button type="button" class="btn btn-secondary" onclick="closeAddProductForm()">Cancel</button>
+                    </div>
+                </form>
+
+                
+                <div style="overflow-x: auto;">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Product Name</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Stock</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Elite Running Shoes</td>
+                                <td>Running</td>
+                                <td>€129.99</td>
+                                <td>45</td>
+                                <td>
+                                    <button class="btn btn-small">Edit</button>
+                                    <button class="btn btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Pro Basketball Shoes</td>
+                                <td>Basketball</td>
+                                <td>€99.99</td>
+                                <td>32</td>
+                                <td>
+                                    <button class="btn btn-small">Edit</button>
+                                    <button class="btn btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Premium Yoga Mat</td>
+                                <td>Fitness</td>
+                                <td>€49.99</td>
+                                <td>78</td>
+                                <td>
+                                    <button class="btn btn-small">Edit</button>
+                                    <button class="btn btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="orders" class="admin-section">
+                <h1>Orders</h1>
+                <div style="overflow-x: auto;">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD-001</td>
+                                <td>John Smith</td>
+                                <td>€259.98</td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>2025-01-15</td>
+                                <td><button class="btn btn-small">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-002</td>
+                                <td>Sarah Johnson</td>
+                                <td>€149.99</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>2025-01-16</td>
+                                <td><button class="btn btn-small">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD-003</td>
+                                <td>Mike Davis</td>
+                                <td>€89.99</td>
+                                <td><span class="status-badge shipped">Shipped</span></td>
+                                <td>2025-01-17</td>
+                                <td><button class="btn btn-small">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="customers" class="admin-section">
+                <h1>Customers</h1>
+                <div style="overflow-x: auto;">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Orders</th>
+                                <th>Total Spent</th>
+                                <th>Joined</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>John Smith</td>
+                                <td>john@example.com</td>
+                                <td>5</td>
+                                <td>€1,245.50</td>
+                                <td>2024-06-15</td>
+                            </tr>
+                            <tr>
+                                <td>Sarah Johnson</td>
+                                <td>sarah@example.com</td>
+                                <td>3</td>
+                                <td>€789.99</td>
+                                <td>2024-08-20</td>
+                            </tr>
+                            <tr>
+                                <td>Mike Davis</td>
+                                <td>mike@example.com</td>
+                                <td>8</td>
+                                <td>€2,156.75</td>
+                                <td>2024-05-10</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="analytics" class="admin-section">
+                <h1>Analytics</h1>
+                <div class="analytics-grid">
+                    <div class="analytics-card">
+                        <h3>📈 Sales Trend</h3>
+                        <p>Monthly sales are up 12% compared to last month</p>
+                        <p>Consistent growth in all product categories</p>
+                    </div>
+                    <div class="analytics-card">
+                        <h3>🏆 Top Products</h3>
+                        <ol>
+                            <li>Elite Running Shoes - 156 sold</li>
+                            <li>Premium Yoga Mat - 134 sold</li>
+                            <li>Hiking Backpack - 98 sold</li>
+                        </ol>
+                    </div>
+                    <div class="analytics-card">
+                        <h3>👥 Customer Insights</h3>
+                        <p>Average customer lifetime value: €1,456</p>
+                        <p>Repeat customer rate: 42%</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="settings" class="admin-section">
+                <h1>Settings</h1>
+                <form class="admin-form">
+                    <h2>Store Settings</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="storeName">Store Name</label>
+                            <input type="text" id="storeName" value="ProGear" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="storeEmail">Store Email</label>
+                            <input type="email" id="storeEmail" value="info@progear.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="storePhone">Store Phone</label>
+                            <input type="tel" id="storePhone" value="+1 (555) 123-4567" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="currency">Currency</label>
+                            <select id="currency">
+                                <option value="USD">USD ($)</option>
+                                <option value="EUR" selected>EUR (€)</option>
+                                <option value="GBP">GBP (£)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Settings</button>
+                        <button type="button" class="btn btn-secondary" onclick="resetSettings()">Reset</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
